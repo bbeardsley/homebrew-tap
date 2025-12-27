@@ -1,4 +1,4 @@
-# Bbeardsley Tap
+# bbeardsley tap
 
 ## How do I install these formulae?
 
